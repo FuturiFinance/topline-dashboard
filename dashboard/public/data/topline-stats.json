@@ -1,204 +1,204 @@
 {
-  "generatedAt": "2026-12-21T16:32:02.394Z",
+  "generatedAt": "2026-12-28T17:27:22.621Z",
   "weeks": [
-    "11/23/2026 - 11/29/2026",
     "11/30/2026 - 12/06/2026",
     "12/07/2026 - 12/13/2026",
-    "12/14/2026 - 12/20/2026"
+    "12/14/2026 - 12/20/2026",
+    "12/21/2026 - 12/27/2026"
   ],
   "researchStats": {
     "Research Requests submitted - Analysts": {
       "weekly": [
-        125,
         219,
         224,
-        213
+        213,
+        108
       ],
-      "fourWeekAvg": 195,
-      "weekOverWeek": -5
+      "fourWeekAvg": 191,
+      "weekOverWeek": -49
     },
     "Reports created - Analysts": {
       "weekly": [
-        295,
         606,
         717,
-        711
+        711,
+        272
       ],
-      "fourWeekAvg": 582,
-      "weekOverWeek": -1
+      "fourWeekAvg": 577,
+      "weekOverWeek": -62
     },
     "TOTAL RESEARCH REQUESTS submitted": {
       "weekly": [
-        4133,
         9656,
         9598,
-        8125
+        8125,
+        3354
       ],
-      "fourWeekAvg": 7878,
-      "weekOverWeek": -15
+      "fourWeekAvg": 7683,
+      "weekOverWeek": -59
     },
     "TOTAL REPORTS created": {
       "weekly": [
-        6938,
         16249,
         15973,
-        14748
+        14748,
+        5810
       ],
-      "fourWeekAvg": 13477,
-      "weekOverWeek": -8
+      "fourWeekAvg": 13195,
+      "weekOverWeek": -61
     },
     "PERSONALITY completed": {
       "weekly": [
-        3310,
         8281,
         8192,
-        6776
+        6776,
+        2863
       ],
-      "fourWeekAvg": 6640,
-      "weekOverWeek": -17
+      "fourWeekAvg": 6528,
+      "weekOverWeek": -58
     },
     "DIGITAL ANALYSIS completed": {
       "weekly": [
-        107,
         135,
         148,
-        120
+        120,
+        35
       ],
-      "fourWeekAvg": 128,
-      "weekOverWeek": -19
+      "fourWeekAvg": 110,
+      "weekOverWeek": -71
     },
     "DIGITAL INTELLIGENCE completed": {
       "weekly": [
-        90,
         58,
         69,
-        58
+        58,
+        9
       ],
-      "fourWeekAvg": 69,
-      "weekOverWeek": -16
+      "fourWeekAvg": 49,
+      "weekOverWeek": -84
     },
     "MAPIT delivered": {
       "weekly": [
-        95,
         57,
         70,
-        61
+        61,
+        12
       ],
-      "fourWeekAvg": 71,
-      "weekOverWeek": -13
+      "fourWeekAvg": 50,
+      "weekOverWeek": -80
     },
     "INSIGHTS delivered": {
       "weekly": [
-        3,
         21,
         8,
-        5
+        5,
+        4
       ],
-      "fourWeekAvg": 9,
-      "weekOverWeek": -37
+      "fourWeekAvg": 10,
+      "weekOverWeek": -20
     },
     "INFOGRAPHICS delivered": {
       "weekly": [
-        13,
         21,
         30,
-        15
+        15,
+        19
       ],
-      "fourWeekAvg": 20,
-      "weekOverWeek": -50
+      "fourWeekAvg": 21,
+      "weekOverWeek": 27
     },
     "PRESENTATIONS delivered": {
       "weekly": [
-        400,
         836,
         799,
-        834
+        834,
+        298
       ],
-      "fourWeekAvg": 717,
-      "weekOverWeek": 4
+      "fourWeekAvg": 692,
+      "weekOverWeek": -64
     },
     "SNAPSHOTS delivered": {
       "weekly": [
-        20,
         34,
         67,
-        30
+        30,
+        13
       ],
-      "fourWeekAvg": 38,
-      "weekOverWeek": -55
+      "fourWeekAvg": 36,
+      "weekOverWeek": -57
     },
     "RESOURCES delivered": {
       "weekly": [
-        58,
         122,
         97,
-        152
+        152,
+        62
       ],
-      "fourWeekAvg": 107,
-      "weekOverWeek": 57
+      "fourWeekAvg": 108,
+      "weekOverWeek": -59
     },
     "Sent to Design": {
       "weekly": [
-        131,
         184,
-        183,
-        228
+        184,
+        250,
+        71
       ],
-      "fourWeekAvg": 182,
-      "weekOverWeek": 25
+      "fourWeekAvg": 172,
+      "weekOverWeek": -72
     }
   },
   "deliverables": {
     "total": {
       "Personality prep": {
         "weekly": [
-          3310,
           8281,
           8192,
-          6776
+          6776,
+          2863
         ],
-        "fourWeekAvg": 6640,
-        "weekOverWeek": -17
+        "fourWeekAvg": 6528,
+        "weekOverWeek": -58
       },
       "Digital Allocation": {
         "weekly": [
-          197,
           193,
           217,
-          178
+          178,
+          44
         ],
-        "fourWeekAvg": 196,
-        "weekOverWeek": -18
+        "fourWeekAvg": 158,
+        "weekOverWeek": -75
       },
       "Map (A)": {
         "weekly": [
           0,
-          0,
           3,
-          2
+          2,
+          0
         ],
         "fourWeekAvg": 1,
-        "weekOverWeek": -33
+        "weekOverWeek": -100
       },
       "Map Total": {
         "weekly": [
-          95,
           57,
           70,
-          61
+          61,
+          12
         ],
-        "fourWeekAvg": 71,
-        "weekOverWeek": -13
+        "fourWeekAvg": 50,
+        "weekOverWeek": -80
       },
       "Research by Analysts (Average minutes)": {
         "weekly": [
-          295,
           606,
           717,
-          711
+          711,
+          272
         ],
-        "fourWeekAvg": 582,
-        "weekOverWeek": -1
+        "fourWeekAvg": 577,
+        "weekOverWeek": -62
       }
     },
     "hours": {
@@ -225,145 +225,145 @@
       "Map (A)": {
         "weekly": [
           0,
-          0,
           0.5,
+          0,
           0
         ],
         "fourWeekAvg": 0.1,
-        "weekOverWeek": -100
+        "weekOverWeek": null
       },
       "Map Total": {
         "weekly": [
           0,
-          0,
           0.5,
+          0,
           0
         ],
         "fourWeekAvg": 0.1,
-        "weekOverWeek": -100
+        "weekOverWeek": null
       },
       "Research by Analysts (Average minutes)": {
         "weekly": [
-          22,
           20,
           20,
+          21,
           21
         ],
-        "fourWeekAvg": 20.8,
-        "weekOverWeek": 5
+        "fourWeekAvg": 20.5,
+        "weekOverWeek": 0
       }
     }
   },
   "analystStats": {
     "Adam": {
       "reportsCompleted": [
-        12,
         50,
         62,
-        86
+        86,
+        6
       ],
       "avgMinutes": [
-        23,
         12,
         14,
-        10
+        10,
+        25
       ],
       "pctOfTotal": [
-        4.1,
         8.3,
         8.6,
-        12.1
+        12.1,
+        2.2
       ],
-      "fourWeekAvg": 53,
-      "weekOverWeek": 39
+      "fourWeekAvg": 51,
+      "weekOverWeek": -93
     },
     "Alison": {
       "reportsCompleted": [
-        20,
         25,
         58,
-        17
+        17,
+        5
       ],
       "avgMinutes": [
-        7,
         8,
         4,
-        7
+        7,
+        11
       ],
       "pctOfTotal": [
-        6.8,
         4.1,
         8.1,
-        2.4
+        2.4,
+        1.8
       ],
-      "fourWeekAvg": 30,
+      "fourWeekAvg": 26,
       "weekOverWeek": -71
     },
     "Amanda": {
       "reportsCompleted": [
-        15,
         46,
         48,
-        29
+        29,
+        0
       ],
       "avgMinutes": [
-        53,
         29,
         25,
-        23
+        23,
+        0
       ],
       "pctOfTotal": [
-        5.1,
         7.6,
         6.7,
-        4.1
+        4.1,
+        0
       ],
-      "fourWeekAvg": 35,
-      "weekOverWeek": -40
+      "fourWeekAvg": 31,
+      "weekOverWeek": -100
     },
     "Anthony": {
       "reportsCompleted": [
-        23,
         25,
         41,
-        18
+        18,
+        14
       ],
       "avgMinutes": [
         40,
-        40,
         37,
-        57
+        57,
+        37
       ],
       "pctOfTotal": [
-        7.8,
         4.1,
         5.7,
-        2.5
+        2.5,
+        5.1
       ],
-      "fourWeekAvg": 27,
-      "weekOverWeek": -56
+      "fourWeekAvg": 25,
+      "weekOverWeek": -22
     },
     "Carly": {
       "reportsCompleted": [
-        15,
         81,
         78,
-        63
+        63,
+        29
       ],
       "avgMinutes": [
-        33,
         13,
         19,
-        15
+        15,
+        21
       ],
       "pctOfTotal": [
-        5.1,
         13.4,
         10.9,
-        8.9
+        8.9,
+        10.7
       ],
-      "fourWeekAvg": 59,
-      "weekOverWeek": -19
+      "fourWeekAvg": 63,
+      "weekOverWeek": -54
     },
     "Cheryl": {
       "reportsCompleted": [
@@ -411,245 +411,245 @@
     },
     "Hayley": {
       "reportsCompleted": [
-        10,
         24,
         18,
+        7,
         7
       ],
       "avgMinutes": [
-        33,
         16,
         32,
-        34
+        34,
+        21
       ],
       "pctOfTotal": [
-        3.4,
         4,
         2.5,
-        1
+        1,
+        2.6
       ],
-      "fourWeekAvg": 15,
-      "weekOverWeek": -61
+      "fourWeekAvg": 14,
+      "weekOverWeek": 0
     },
     "Jeff": {
       "reportsCompleted": [
-        18,
         20,
         18,
-        29
+        29,
+        10
       ],
       "avgMinutes": [
-        30,
         22,
         31,
-        20
+        20,
+        40
       ],
       "pctOfTotal": [
-        6.1,
         3.3,
         2.5,
-        4.1
+        4.1,
+        3.7
       ],
-      "fourWeekAvg": 21,
-      "weekOverWeek": 61
+      "fourWeekAvg": 19,
+      "weekOverWeek": -66
     },
     "Jenn": {
       "reportsCompleted": [
-        9,
         50,
         37,
-        64
-      ],
-      "avgMinutes": [
-        17,
-        19,
-        24,
-        13
-      ],
-      "pctOfTotal": [
-        3.1,
-        8.3,
-        5.2,
-        9
-      ],
-      "fourWeekAvg": 40,
-      "weekOverWeek": 73
-    },
-    "Jordan": {
-      "reportsCompleted": [
-        4,
-        15,
-        13,
+        64,
         18
       ],
       "avgMinutes": [
-        5,
-        12,
-        21,
-        16
-      ],
-      "pctOfTotal": [
-        1.4,
-        2.5,
-        1.8,
-        2.5
-      ],
-      "fourWeekAvg": 13,
-      "weekOverWeek": 38
-    },
-    "Kyle": {
-      "reportsCompleted": [
-        35,
-        63,
-        45,
-        65
-      ],
-      "avgMinutes": [
-        8,
-        11,
-        9,
-        13
-      ],
-      "pctOfTotal": [
-        11.9,
-        10.4,
-        6.3,
-        9.1
-      ],
-      "fourWeekAvg": 52,
-      "weekOverWeek": 44
-    },
-    "Marina": {
-      "reportsCompleted": [
-        53,
-        85,
-        138,
-        148
-      ],
-      "avgMinutes": [
-        23,
-        27,
-        18,
-        18
-      ],
-      "pctOfTotal": [
-        18,
-        14,
-        19.2,
-        20.8
-      ],
-      "fourWeekAvg": 106,
-      "weekOverWeek": 7
-    },
-    "Marta": {
-      "reportsCompleted": [
-        24,
-        28,
-        32,
-        0
-      ],
-      "avgMinutes": [
-        12,
-        15,
-        14,
-        0
-      ],
-      "pctOfTotal": [
-        8.1,
-        4.6,
-        4.5,
-        0
-      ],
-      "fourWeekAvg": 21,
-      "weekOverWeek": -100
-    },
-    "Meghan": {
-      "reportsCompleted": [
-        11,
-        3,
-        13,
-        48
-      ],
-      "avgMinutes": [
-        9,
         19,
-        15,
+        24,
+        13,
         22
       ],
       "pctOfTotal": [
-        3.7,
-        0.5,
+        8.3,
+        5.2,
+        9,
+        6.6
+      ],
+      "fourWeekAvg": 42,
+      "weekOverWeek": -72
+    },
+    "Jordan": {
+      "reportsCompleted": [
+        15,
+        13,
+        18,
+        0
+      ],
+      "avgMinutes": [
+        12,
+        21,
+        16,
+        0
+      ],
+      "pctOfTotal": [
+        2.5,
         1.8,
-        6.8
+        2.5,
+        0
+      ],
+      "fourWeekAvg": 12,
+      "weekOverWeek": -100
+    },
+    "Kyle": {
+      "reportsCompleted": [
+        63,
+        45,
+        65,
+        18
+      ],
+      "avgMinutes": [
+        11,
+        9,
+        13,
+        6
+      ],
+      "pctOfTotal": [
+        10.4,
+        6.3,
+        9.1,
+        6.6
+      ],
+      "fourWeekAvg": 48,
+      "weekOverWeek": -72
+    },
+    "Marina": {
+      "reportsCompleted": [
+        85,
+        138,
+        148,
+        88
+      ],
+      "avgMinutes": [
+        27,
+        18,
+        18,
+        22
+      ],
+      "pctOfTotal": [
+        14,
+        19.2,
+        20.8,
+        32.4
+      ],
+      "fourWeekAvg": 115,
+      "weekOverWeek": -41
+    },
+    "Marta": {
+      "reportsCompleted": [
+        28,
+        32,
+        0,
+        17
+      ],
+      "avgMinutes": [
+        15,
+        14,
+        0,
+        18
+      ],
+      "pctOfTotal": [
+        4.6,
+        4.5,
+        0,
+        6.3
       ],
       "fourWeekAvg": 19,
-      "weekOverWeek": 269
+      "weekOverWeek": 100
+    },
+    "Meghan": {
+      "reportsCompleted": [
+        3,
+        13,
+        48,
+        0
+      ],
+      "avgMinutes": [
+        19,
+        15,
+        22,
+        0
+      ],
+      "pctOfTotal": [
+        0.5,
+        1.8,
+        6.8,
+        0
+      ],
+      "fourWeekAvg": 16,
+      "weekOverWeek": -100
     },
     "Nicole": {
       "reportsCompleted": [
-        11,
         3,
         14,
-        26
+        26,
+        0
       ],
       "avgMinutes": [
-        29,
         39,
         3,
-        1
+        1,
+        0
       ],
       "pctOfTotal": [
-        3.7,
         0.5,
         2,
-        3.7
+        3.7,
+        0
       ],
-      "fourWeekAvg": 14,
-      "weekOverWeek": 86
+      "fourWeekAvg": 11,
+      "weekOverWeek": -100
     },
     "Rose": {
       "reportsCompleted": [
-        6,
         14,
         17,
-        25
+        25,
+        11
       ],
       "avgMinutes": [
-        0,
         58,
         16,
-        56
+        56,
+        0
       ],
       "pctOfTotal": [
-        2,
         2.3,
         2.4,
-        3.5
+        3.5,
+        4
       ],
-      "fourWeekAvg": 16,
-      "weekOverWeek": 47
+      "fourWeekAvg": 17,
+      "weekOverWeek": -56
     },
     "Steve": {
       "reportsCompleted": [
-        20,
         56,
         67,
-        56
+        56,
+        41
       ],
       "avgMinutes": [
         6,
         6,
-        6,
-        10
+        10,
+        5
       ],
       "pctOfTotal": [
-        6.8,
         9.2,
         9.3,
-        7.9
+        7.9,
+        15.1
       ],
-      "fourWeekAvg": 50,
-      "weekOverWeek": -16
+      "fourWeekAvg": 55,
+      "weekOverWeek": -27
     },
     "Susan": {
       "reportsCompleted": [
@@ -675,22 +675,22 @@
     },
     "Terry": {
       "reportsCompleted": [
-        9,
         18,
         18,
-        12
+        12,
+        8
       ],
       "avgMinutes": [
-        50,
         47,
         20,
-        14
+        14,
+        38
       ],
       "pctOfTotal": [
-        3.1,
         3,
         2.5,
-        1.7
+        1.7,
+        2.9
       ],
       "fourWeekAvg": 14,
       "weekOverWeek": -33
@@ -726,12 +726,12 @@
           "avgDesignTime": 103.1
         },
         {
-          "totalRequests": 18,
-          "totalReports": 86,
-          "totalDesigns": 14,
-          "avgRequestTime": 50.6,
-          "avgReportTime": 10.6,
-          "avgDesignTime": 198.9
+          "totalRequests": 3,
+          "totalReports": 6,
+          "totalDesigns": 3,
+          "avgRequestTime": 50.5,
+          "avgReportTime": 25.3,
+          "avgDesignTime": 0
         }
       ]
     },
@@ -764,12 +764,12 @@
           "avgDesignTime": 94
         },
         {
-          "totalRequests": 17,
-          "totalReports": 17,
-          "totalDesigns": 14,
-          "avgRequestTime": 7.4,
-          "avgReportTime": 7.4,
-          "avgDesignTime": 48.5
+          "totalRequests": 5,
+          "totalReports": 5,
+          "totalDesigns": 5,
+          "avgRequestTime": 11.7,
+          "avgReportTime": 11.7,
+          "avgDesignTime": 0
         }
       ]
     },
@@ -802,12 +802,12 @@
           "avgDesignTime": 68.1
         },
         {
-          "totalRequests": 9,
-          "totalReports": 29,
-          "totalDesigns": 6,
-          "avgRequestTime": 77.1,
-          "avgReportTime": 23.9,
-          "avgDesignTime": 62.4
+          "totalRequests": 0,
+          "totalReports": 0,
+          "totalDesigns": 0,
+          "avgRequestTime": 0,
+          "avgReportTime": 0,
+          "avgDesignTime": 0
         }
       ]
     },
@@ -840,12 +840,12 @@
           "avgDesignTime": 70.5
         },
         {
-          "totalRequests": 12,
-          "totalReports": 18,
-          "totalDesigns": 12,
-          "avgRequestTime": 86.1,
-          "avgReportTime": 57.4,
-          "avgDesignTime": 83.8
+          "totalRequests": 5,
+          "totalReports": 14,
+          "totalDesigns": 5,
+          "avgRequestTime": 105.7,
+          "avgReportTime": 37.8,
+          "avgDesignTime": 61
         }
       ]
     },
@@ -878,12 +878,12 @@
           "avgDesignTime": 72.8
         },
         {
-          "totalRequests": 15,
-          "totalReports": 63,
-          "totalDesigns": 9,
-          "avgRequestTime": 65.3,
-          "avgReportTime": 15.6,
-          "avgDesignTime": 109.9
+          "totalRequests": 14,
+          "totalReports": 29,
+          "totalDesigns": 11,
+          "avgRequestTime": 45.3,
+          "avgReportTime": 21.9,
+          "avgDesignTime": 112.5
         }
       ]
     },
@@ -954,12 +954,12 @@
           "avgDesignTime": 50.6
         },
         {
-          "totalRequests": 16,
-          "totalReports": 64,
-          "totalDesigns": 14,
-          "avgRequestTime": 55.5,
-          "avgReportTime": 13.9,
-          "avgDesignTime": 79.8
+          "totalRequests": 9,
+          "totalReports": 18,
+          "totalDesigns": 4,
+          "avgRequestTime": 44.7,
+          "avgReportTime": 22.4,
+          "avgDesignTime": 86.3
         }
       ]
     },
@@ -992,12 +992,12 @@
           "avgDesignTime": 56.1
         },
         {
-          "totalRequests": 5,
-          "totalReports": 18,
-          "totalDesigns": 4,
-          "avgRequestTime": 58.8,
-          "avgReportTime": 16.3,
-          "avgDesignTime": 43.2
+          "totalRequests": 0,
+          "totalReports": 0,
+          "totalDesigns": 0,
+          "avgRequestTime": 0,
+          "avgReportTime": 0,
+          "avgDesignTime": 0
         }
       ]
     },
@@ -1030,12 +1030,12 @@
           "avgDesignTime": 70.7
         },
         {
-          "totalRequests": 8,
-          "totalReports": 65,
-          "totalDesigns": 8,
-          "avgRequestTime": 106.2,
-          "avgReportTime": 13.1,
-          "avgDesignTime": 196.7
+          "totalRequests": 3,
+          "totalReports": 18,
+          "totalDesigns": 3,
+          "avgRequestTime": 36.6,
+          "avgReportTime": 6.1,
+          "avgDesignTime": 70.2
         }
       ]
     },
@@ -1107,11 +1107,11 @@
         },
         {
           "totalRequests": 16,
-          "totalReports": 56,
-          "totalDesigns": 11,
-          "avgRequestTime": 36.8,
-          "avgReportTime": 10.5,
-          "avgDesignTime": 127.4
+          "totalReports": 41,
+          "totalDesigns": 14,
+          "avgRequestTime": 15.1,
+          "avgReportTime": 5.9,
+          "avgDesignTime": 81.7
         }
       ]
     },
@@ -1144,12 +1144,12 @@
           "avgDesignTime": 60.4
         },
         {
-          "totalRequests": 8,
-          "totalReports": 12,
-          "totalDesigns": 7,
-          "avgRequestTime": 111.6,
-          "avgReportTime": 74.4,
-          "avgDesignTime": 79.6
+          "totalRequests": 4,
+          "totalReports": 8,
+          "totalDesigns": 3,
+          "avgRequestTime": 76,
+          "avgReportTime": 0,
+          "avgDesignTime": 0
         }
       ]
     },
@@ -1223,9 +1223,9 @@
           "totalRequests": 6,
           "totalReports": 7,
           "totalDesigns": 6,
-          "avgRequestTime": 109.9,
-          "avgReportTime": 94.2,
-          "avgDesignTime": 90.9
+          "avgRequestTime": 25.4,
+          "avgReportTime": 21.8,
+          "avgDesignTime": 118.2
         }
       ]
     },
@@ -1258,12 +1258,12 @@
           "avgDesignTime": 63.6
         },
         {
-          "totalRequests": 14,
-          "totalReports": 29,
-          "totalDesigns": 10,
-          "avgRequestTime": 42.2,
-          "avgReportTime": 20.4,
-          "avgDesignTime": 64
+          "totalRequests": 7,
+          "totalReports": 10,
+          "totalDesigns": 5,
+          "avgRequestTime": 57.9,
+          "avgReportTime": 40.5,
+          "avgDesignTime": 59.5
         }
       ]
     },
@@ -1296,12 +1296,12 @@
           "avgDesignTime": 79.2
         },
         {
-          "totalRequests": 0,
-          "totalReports": 0,
-          "totalDesigns": 0,
-          "avgRequestTime": 0,
-          "avgReportTime": 0,
-          "avgDesignTime": 0
+          "totalRequests": 9,
+          "totalReports": 17,
+          "totalDesigns": 8,
+          "avgRequestTime": 34.7,
+          "avgReportTime": 18.4,
+          "avgDesignTime": 167
         }
       ]
     },
@@ -1334,12 +1334,12 @@
           "avgDesignTime": 85.4
         },
         {
-          "totalRequests": 11,
-          "totalReports": 48,
-          "totalDesigns": 9,
-          "avgRequestTime": 100.3,
-          "avgReportTime": 23,
-          "avgDesignTime": 95.4
+          "totalRequests": 0,
+          "totalReports": 0,
+          "totalDesigns": 0,
+          "avgRequestTime": 0,
+          "avgReportTime": 0,
+          "avgDesignTime": 0
         }
       ]
     },
@@ -1372,12 +1372,12 @@
           "avgDesignTime": 73.2
         },
         {
-          "totalRequests": 12,
-          "totalReports": 26,
-          "totalDesigns": 9,
-          "avgRequestTime": 133.8,
-          "avgReportTime": 61.8,
-          "avgDesignTime": 117
+          "totalRequests": 0,
+          "totalReports": 0,
+          "totalDesigns": 0,
+          "avgRequestTime": 0,
+          "avgReportTime": 0,
+          "avgDesignTime": 0
         }
       ]
     },
@@ -1410,12 +1410,12 @@
           "avgDesignTime": 83
         },
         {
-          "totalRequests": 13,
-          "totalReports": 25,
-          "totalDesigns": 13,
-          "avgRequestTime": 108.8,
-          "avgReportTime": 56.6,
-          "avgDesignTime": 72
+          "totalRequests": 6,
+          "totalReports": 11,
+          "totalDesigns": 6,
+          "avgRequestTime": 110.5,
+          "avgReportTime": 60.3,
+          "avgDesignTime": 61.3
         }
       ]
     }
